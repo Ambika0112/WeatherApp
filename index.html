@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Weather Now</h1>
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="Enter city name">
+                <button id="search-btn">Search</button>
+            </div>
+        </header>
+
+        <main class="main-content" id="content">
+           
+            <section class="current-weather">
+                <div class="location">
+                    <h2 id="city-name">Bengaluru</h2>
+                    <p id="current-date">Saturday, 17 Jan</p>
+                </div>
+                <div class="temperature">
+                    <h1 id="temp">24°C</h1>
+                    <p id="weather-desc">Cloudy</p>
+                </div>
+                <div class="weather-icon">
+                    <img id="weather-img" src="./assets/sun (1).png" alt="weather icon" >
+                </div>
+            </section>
+
+            <section class="weather-details">
+                <div class="detail-card">
+                    <h3>Humidity</h3>
+                    <p id="humidity">65%</p>
+                </div>
+                <div class="detail-card">
+                    <h3>Wind Speed</h3>
+                    <p id="wind-speed">12 km/h</p>
+                </div>
+                <div class="detail-card">
+                    <h3>Feels Like</h3>
+                    <p id="feels-like">22°C</p>
+                </div>
+                <div class="detail-card">
+                    <h3>Pressure</h3>
+                    <p id="pressure">1013 hPa</p>
+                </div>
+            </section>
+
+            <section class="sun-info">
+                <div class="sun-card">
+                    <h3>Sunrise</h3>
+                    <p id="sunrise">06:30 AM</p>
+                    <img src="./assets/sun (1).png" class="sun-img">
+                </div>
+                <div class="sun-card">
+                    <h3>Sunset</h3>
+                    <p id="sunset">06:15 PM</p>
+                    <img src="./assets/sunset.png" class="sun-img">
+
+                </div>
+            </section>
+
+            <section class="extra-features">
+                <button class="feature-btn" id="save-btn">Save City</button>
+            </section>
+
+            
+        </main>
+        <section class="saved-cities" id="saved-cities">
+                <h3>Saved Cities</h3>
+                <div id="saved-list"></div>
+        </section>
+
+        <footer class="footer">
+            <p>Weather data updates every hour</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
